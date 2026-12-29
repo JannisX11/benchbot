@@ -107,12 +107,12 @@ registerPrefixCommand(scriptName, prefixPath, {
     sendMessage(message, {
       title: displayName(entityData),
       description: quoteList(bones),
-      thumbnail: `https://wynem.com/assets/images/minecraft/renders/${entity}.webp`,
+      thumbnail: `https://ewanhowell.com/assets/images/minecraft/renders/${entity}.webp`,
       fields: fields.length ? fields : undefined,
       footer,
       components: [component.row(
-        component.button({ label: "View online", url: `https://wynem.com/cem/?entity=${entity}` }),
-        component.button({ label: "Download template", url: `https://wynem.com/cem/?entity=${entity}&download` }),
+        component.button({ label: "View online", url: `https://ewanhowell.com/cem/?entity=${entity}` }),
+        component.button({ label: "Download template", url: `https://ewanhowell.com/cem/?entity=${entity}&download` }),
         component.button({ label: "Open in Blockbench", url: `https://web.blockbench.net/?plugins=cem_template_loader&model=${entity}&texture` })
       )],
       processing

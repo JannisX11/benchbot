@@ -17,7 +17,7 @@ registerLoadIn(scriptName, {
       }
       return plugins
     },
-    cem: () => get("https://wynem.com/assets/json/cem_template_models.json"),
+    cem: () => get("https://ewanhowell.com/assets/json/cem_template_models.json"),
     async minecraftTitleGenerator() {
       const stats = await get("https://api.wynem.com/blockbench/minecrafttitlegenerator/stats", { headers: { source: "blockbench" } })
       const statsAll = await get("https://api.wynem.com/blockbench/minecrafttitlegenerator/statsall", { headers: { source: "blockbench" } })
